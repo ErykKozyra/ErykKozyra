@@ -7,10 +7,10 @@
 ### expo-subscription-starter
 
 <p><a href="https://erykkozyra.github.io/expo-subscription-starter/">
-  <img src="./expo-subscription-starter-v2.webp" width="100%" alt="Paperwork in. App out. A blue machine takes in a stack of documents, seven green lamps check them, and a phone with the paywall screen comes out.">
+  <img src="./expo-subscription-starter-v3.webp" width="100%" alt="Paperwork in. App out. A blue machine takes in a stack of documents, seven green lamps check them, and a phone with the paywall screen comes out.">
 </a></p>
 
-[expo-subscription-starter](https://github.com/ErykKozyra/expo-subscription-starter) is my open source Expo starter for subscription apps, iOS first. The paywall, eight languages, the store listing, the privacy manifest and the legal pages are files in the repo, and one command, `pnpm check`, verifies them on every push. It is set up for coding agents: `AGENTS.md`, seven skills and an MCP server let an agent check its own work.
+[expo-subscription-starter](https://github.com/ErykKozyra/expo-subscription-starter) is my open source Expo starter for subscription apps, iOS first. The paywall, eight languages, the store listing, the privacy manifest and the legal pages are files in the repo, and one command, `pnpm check`, verifies them on every push. A free app with Pro features is wired in: a free limit, a lock and a paywall you can close. It is set up for coding agents: `AGENTS.md`, seven skills and an MCP server let an agent check its own work.
 
 ```sh
 git clone https://github.com/ErykKozyra/expo-subscription-starter.git my-app
